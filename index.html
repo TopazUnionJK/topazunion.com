@@ -78,6 +78,7 @@ body:has(.legal:target) #start{display:none}
 .shots.land{grid-template-columns:1fr 1fr}
 .plist{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:24px 48px}
 .plist h3{margin-bottom:4px}
+.pthumb{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--border);border-radius:4px;margin-bottom:16px}
 .lang{position:absolute;top:24px;right:24px;z-index:2;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.2em;color:var(--ice);background:var(--night-800);border:1px solid var(--border);padding:6px 10px;border-radius:2px;text-decoration:none}
 .lang:hover{border-color:var(--topaz)}
 mark{background:#ffe27a;color:#04070c;padding:0 4px}
@@ -147,8 +148,10 @@ mark{background:#ffe27a;color:#04070c;padding:0 4px}
 <div class="card plan">
 <span class="tag tag-soon">In Planung</span>
 <ul class="plist">
-<li><h3>Lolas Atelier</h3><p class="muted"><mark>Kurzbeschreibung folgt</mark></p></li>
-<li><h3>Garden Rush</h3><p class="muted">Ein Labyrinthspiel mit dem Gartenzwerg Willi: 60 Level in 12 Gärten.</p></li>
+<li><img class="pthumb" src="img/piratenschach.jpg" width="800" height="549" alt="Piratenschach, laufende Partie mit drei Crews auf dem dreieckigen Brett" loading="lazy"><h3>Piratenschach</h3><p class="muted">Ein Strategiespiel für drei Crews auf einem dreieckigen Brett mit 100 Feldern. Wer zuerst 51 Felder besitzt, gewinnt. Gespielt wird gegen den Computer in fünf Stärken oder zu zweit und zu dritt an einem Gerät.</p></li>
+<li><img class="pthumb" src="img/lottas-atelier.jpg" width="533" height="617" alt="Lottas Atelier, Lili und Milo stehen gemeinsam in der Boutique" loading="lazy" style="object-position:center 35%"><h3>Lottas Atelier</h3><p class="muted">Ein Anziehspiel mit Lili und Milo: Kleidung, Frisuren und Accessoires kombinieren, Farben ausprobieren und eigene Stoffmuster malen. Die fertigen Looks kommen ins Fotoalbum.</p></li>
+<li><img class="pthumb" src="img/mias-mandala.jpg" width="800" height="549" alt="Mias Mandala, teilweise ausgemalter Schmetterling neben der Farbpalette" loading="lazy"><h3>Mias Mandala</h3><p class="muted">Ein Malbuch mit detailreichen Tier-, Blumen- und Stadtmotiven. Aus einzelnen Motiven entstehen eigene Vorlagen, aus Fotos werden Ausmalbilder. Funktioniert auch offline.</p></li>
+<li><img class="pthumb" src="img/garden-rush.jpg" width="450" height="800" alt="Garden Rush, Labyrinth aus Hecken mit Gartenzwerg Willi und den Nachbarn" loading="lazy"><h3>Garden Rush</h3><p class="muted">Ein Labyrinthspiel mit dem Gartenzwerg Willi: 60 Level in zwölf Gärten. Willi sammelt goldene Steinchen und weicht den Nachbarn aus, gesteuert mit einem Finger.</p></li>
 </ul>
 </div>
 </div></section>

@@ -78,6 +78,7 @@ body:has(.legal:target) #start{display:none}
 .shots.land{grid-template-columns:1fr 1fr}
 .plist{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:24px 48px}
 .plist h3{margin-bottom:4px}
+.pthumb{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--border);border-radius:4px;margin-bottom:16px}
 .lang{position:absolute;top:24px;right:24px;z-index:2;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.2em;color:var(--ice);background:var(--night-800);border:1px solid var(--border);padding:6px 10px;border-radius:2px;text-decoration:none}
 .lang:hover{border-color:var(--topaz)}
 mark{background:#ffe27a;color:#04070c;padding:0 4px}
@@ -147,8 +148,10 @@ mark{background:#ffe27a;color:#04070c;padding:0 4px}
 <div class="card plan">
 <span class="tag tag-soon">Planned</span>
 <ul class="plist">
-<li><h3>Lolas Atelier</h3><p class="muted"><mark>Description coming soon</mark></p></li>
-<li><h3>Garden Rush</h3><p class="muted">A maze game starring Willi the garden gnome: 60 levels across 12 gardens.</p></li>
+<li><img class="pthumb" src="../img/piratenschach.jpg" width="800" height="549" alt="Piratenschach, a match in progress with three crews on the triangular board" loading="lazy"><h3>Piratenschach</h3><p class="muted">A strategy game for three crews on a triangular board of 100 squares. The first to hold 51 squares wins. Play against the computer at five difficulty levels, or with two or three people on one device.</p></li>
+<li><img class="pthumb" src="../img/lottas-atelier.jpg" width="533" height="617" alt="Lottas Atelier, Lili and Milo standing together in the boutique" loading="lazy" style="object-position:center 35%"><h3>Lottas Atelier</h3><p class="muted">A dress-up game with Lili and Milo: mix clothes, hairstyles and accessories, try out colours and paint your own fabric patterns. Finished looks go into the photo album.</p></li>
+<li><img class="pthumb" src="../img/mias-mandala.jpg" width="800" height="549" alt="Mias Mandala, a partly coloured butterfly next to the colour palette" loading="lazy"><h3>Mias Mandala</h3><p class="muted">A colouring book with detailed animal, flower and city motifs. Combine single motifs into your own templates or turn photos into colouring pages. Works offline too.</p></li>
+<li><img class="pthumb" src="../img/garden-rush.jpg" width="450" height="800" alt="Garden Rush, a hedge maze with Willi the garden gnome and the neighbours" loading="lazy"><h3>Garden Rush</h3><p class="muted">A maze game starring Willi the garden gnome: 60 levels across twelve gardens. Willi collects golden pebbles and dodges the neighbours, all with one finger.</p></li>
 </ul>
 </div>
 </div></section>
