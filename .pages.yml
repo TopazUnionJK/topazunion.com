@@ -1,0 +1,156 @@
+# Pages CMS: Editor für topazunion.com (https://app.pagescms.org)
+# Jede gespeicherte Änderung ist ein Commit auf main; GitHub Pages veröffentlicht sie nach etwa einer Minute.
+
+media:
+  input: img
+  output: /img
+  extensions: [jpg, jpeg, png, webp, gif, svg]
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: de
+    label: Website Deutsch
+    type: file
+    path: _data/de.yml
+    fields:
+      - { name: title, label: Seitentitel (Browser-Tab), type: string }
+      - { name: description, label: Beschreibung für Suchmaschinen, type: text }
+      - &hero
+        name: hero
+        label: Startbereich
+        type: object
+        fields:
+          - { name: over, label: Kleine Überzeile, type: string }
+          - { name: title, label: Große Überschrift, type: string }
+          - { name: lead, label: Einleitungstext, type: text, description: "**fett** und [Link](https://…) sind möglich. Leerzeile = Zeilenumbruch. Keine Listen oder Überschriften." }
+          - { name: button, label: Text auf dem Knopf, type: string }
+      - &games_section
+        name: games_section
+        label: Spiele – Überschrift
+        type: object
+        fields:
+          - { name: over, label: Kleine Überzeile, type: string }
+          - { name: title, label: Überschrift, type: string }
+      - &games
+        name: games
+        label: Spiele (große Karten)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name} – {status}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: status, label: Status-Etikett, type: string, description: "z. B. Demnächst, In Arbeit" }
+          - { name: highlight, label: Etikett orange hervorheben, type: boolean, description: "Laut CI nur bei einem Spiel pro Seite (aktuell Kugelklau)." }
+          - { name: claim, label: Claim (optional), type: string }
+          - { name: text, label: Haupttext, type: text, description: "**fett** und [Link](https://…) sind möglich. Leerzeile = Zeilenumbruch. Keine Listen oder Überschriften." }
+          - { name: facts, label: Aufzählungspunkte (optional), type: string, list: true }
+          - { name: note, label: Grauer Zusatztext (optional), type: text }
+          - name: layout
+            label: Bildanordnung
+            type: select
+            default: hoch
+            options:
+              values:
+                - { value: hoch, label: "Hochformat – Bilder rechts neben dem Text" }
+                - { value: quer, label: "Querformat – Bilder unter dem Text" }
+          - name: images
+            label: Bilder
+            type: object
+            list: true
+            fields:
+              - { name: src, label: Bild, type: image }
+              - { name: alt, label: Bildbeschreibung (für Screenreader und Google), type: string }
+              - { name: caption, label: Bildunterschrift, type: string }
+      - &planned
+        name: planned
+        label: In Planung
+        type: object
+        fields:
+          - { name: status, label: Etikett, type: string }
+          - name: games
+            label: Spiele
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name}"
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: image, label: Bild, type: image, description: "Wird im Format 4:3 zugeschnitten." }
+              - { name: alt, label: Bildbeschreibung, type: string }
+              - name: focus
+                label: Bildausschnitt
+                type: select
+                default: center
+                options:
+                  values:
+                    - { value: center, label: Mitte }
+                    - { value: "center 15%", label: Oben }
+                    - { value: "center 35%", label: Etwas oberhalb der Mitte }
+                    - { value: "center 85%", label: Unten }
+              - { name: text, label: Text, type: text }
+      - &studio
+        name: studio
+        label: Studio
+        type: object
+        fields:
+          - { name: over, label: Kleine Überzeile, type: string }
+          - { name: title, label: Überschrift, type: string }
+          - { name: text, label: Text, type: text }
+          - name: people
+            label: Personen
+            type: object
+            list: true
+            fields:
+              - { name: role, label: Rolle, type: string }
+              - { name: name, label: Name, type: string }
+              - { name: email, label: E-Mail, type: string }
+      - &contact
+        name: contact
+        label: Kontakt
+        type: object
+        fields:
+          - { name: over, label: Kleine Überzeile, type: string }
+          - { name: title, label: Überschrift, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: email, label: E-Mail-Adresse, type: string }
+          - { name: address, label: Adresszeile, type: string }
+      - &footer
+        name: footer
+        label: Fußzeile
+        type: object
+        fields:
+          - { name: copyright, label: Copyright-Zeile, type: string }
+          - { name: impressum, label: Linktext Impressum, type: string }
+          - { name: datenschutz, label: Linktext Datenschutz, type: string }
+          - { name: other_language, label: Linktext andere Sprache, type: string }
+      - name: legal
+        label: Impressum und Datenschutz
+        type: object
+        fields:
+          - { name: back, label: Linktext zurück, type: string }
+          - { name: impressum_title, label: Überschrift Impressum, type: string }
+          - { name: impressum, label: Impressum, type: rich-text, options: { format: html } }
+          - { name: datenschutz_title, label: Überschrift Datenschutz, type: string }
+          - { name: datenschutz, label: Datenschutzerklärung, type: rich-text, options: { format: html } }
+          - { name: stand, label: "Stand-Zeile unter dem Datenschutz", type: string }
+
+  - name: en
+    label: Website Englisch
+    type: file
+    path: _data/en.yml
+    fields:
+      - { name: title, label: Seitentitel (Browser-Tab), type: string }
+      - { name: description, label: Beschreibung für Suchmaschinen, type: text }
+      - *hero
+      - *games_section
+      - *games
+      - *planned
+      - *studio
+      - *contact
+      - *footer

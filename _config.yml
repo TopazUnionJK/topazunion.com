@@ -1,0 +1,10 @@
+# Jekyll-Einstellungen für GitHub Pages.
+# Inhalte stehen in _data/de.yml und _data/en.yml und werden über Pages CMS bearbeitet.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - CI
+  - README.md
+  - "*.zip"

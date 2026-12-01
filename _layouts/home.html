@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+{%- assign d = site.data[page.lang] %}
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ d.title | escape }}</title>
+<link rel="alternate" hreflang="de" href="https://topazunion.com/">
+<link rel="alternate" hreflang="en" href="https://topazunion.com/en/">
+<meta name="description" content="{{ d.description | escape }}">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preload" href="/assets/fonts/montserrat-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+{% include style.css %}</style>
+</head>
+<body>
+
+<main>
+<div id="start">
+<section class="hero"><a class="lang" href="{{ page.other_url }}" hreflang="{{ page.other_lang }}" lang="{{ page.other_lang }}">{{ page.other_lang | upcase }}</a><div class="wrap">
+<img src="/assets/logo.png" width="320" height="232" alt="TOPAZ UNION Games">
+<p class="over">{{ d.hero.over | escape }}</p>
+<h1>{{ d.hero.title | escape }}</h1>
+<p class="lead">{% include md.html t=d.hero.lead %}</p>
+<a class="btn" href="#spiele">{{ d.hero.button | escape }}</a>
+</div></section>
+
+<section class="sec" id="spiele"><div class="wrap">
+<p class="over">{{ d.games_section.over | escape }}</p>
+<h2>{{ d.games_section.title | escape }}</h2>
+{%- for g in d.games %}
+{%- assign quer = false %}{% if g.layout == "quer" or g.images == nil or g.images.size == 0 %}{% assign quer = true %}{% endif %}
+<div class="feature{% if quer %} wide{% endif %}">
+<div class="ftext">
+{% if g.status and g.status != "" %}<span class="tag{% unless g.highlight %} tag-soon{% endunless %}">{{ g.status | escape }}</span>
+{% endif %}<h3 class="gname">{{ g.name | escape }}</h3>
+{% if g.claim and g.claim != "" %}<p class="claim">{{ g.claim | escape }}</p>
+{% endif %}{% if g.text and g.text != "" %}<p>{% include md.html t=g.text %}</p>
+{% endif %}{% if g.facts and g.facts.size > 0 %}<ul class="facts">
+{% for f in g.facts %}{% if f and f != "" %}<li>{% include md.html t=f %}</li>
+{% endif %}{% endfor %}</ul>
+{% endif %}{% if g.note and g.note != "" %}<p class="muted">{% include md.html t=g.note %}</p>
+{% endif %}</div>
+{% if g.images and g.images.size > 0 %}<div class="shots{% if g.layout == "quer" %} land{% endif %}">
+{% for i in g.images %}{% if i.src and i.src != "" %}<figure><img src="{{ i.src | escape }}" alt="{{ i.alt | escape }}" loading="lazy">{% if i.caption and i.caption != "" %}<figcaption>{{ i.caption | escape }}</figcaption>{% endif %}</figure>
+{% endif %}{% endfor %}</div>
+{% endif %}</div>
+{%- endfor %}
+{%- if d.planned.games and d.planned.games.size > 0 %}
+<div class="card plan">
+{% if d.planned.status and d.planned.status != "" %}<span class="tag tag-soon">{{ d.planned.status | escape }}</span>{% endif %}
+<ul class="plist">
+{% for p in d.planned.games %}<li>{% if p.image and p.image != "" %}<img class="pthumb" src="{{ p.image | escape }}" alt="{{ p.alt | escape }}" loading="lazy"{% if p.focus and p.focus != "center" %} style="object-position:{{ p.focus }}"{% endif %}>{% endif %}<h3>{{ p.name | escape }}</h3>{% if p.text and p.text != "" %}<p class="muted">{% include md.html t=p.text %}</p>{% endif %}</li>
+{% endfor %}</ul>
+</div>
+{%- endif %}
+</div></section>
+
+<section class="sec" id="studio"><div class="wrap">
+<p class="over">{{ d.studio.over | escape }}</p>
+<h2>{{ d.studio.title | escape }}</h2>
+<p>{% include md.html t=d.studio.text %}</p>
+<div class="grid">
+{% for m in d.studio.people %}<div class="card"><p class="role">{{ m.role | escape }}</p><h3>{{ m.name | escape }}</h3>{% if m.email and m.email != "" %}<p class="muted"><a href="mailto:{{ m.email | escape }}">{{ m.email | escape }}</a></p>{% endif %}</div>
+{% endfor %}</div>
+</div></section>
+
+<section class="sec" id="kontakt"><div class="wrap">
+<p class="over">{{ d.contact.over | escape }}</p>
+<h2>{{ d.contact.title | escape }}</h2>
+<p>{% include md.html t=d.contact.text %}</p>
+{% if d.contact.email and d.contact.email != "" %}<p class="mail" style="margin-top:16px"><a href="mailto:{{ d.contact.email | escape }}">{{ d.contact.email | escape }}</a></p>{% endif %}
+<p class="muted" style="margin-top:16px">{{ d.contact.address | escape }}</p>
+</div></section>
+</div>
+{%- if d.legal %}
+
+<article class="legal" id="impressum"><div class="wrap">
+<a class="back" href="#start">{{ d.legal.back | escape }}</a>
+<h1>{{ d.legal.impressum_title | escape }}</h1>
+{{ d.legal.impressum }}
+</div></article>
+
+<article class="legal" id="datenschutz"><div class="wrap">
+<a class="back" href="#start">{{ d.legal.back | escape }}</a>
+<h1>{{ d.legal.datenschutz_title | escape }}</h1>
+{{ d.legal.datenschutz }}
+{% if d.legal.stand and d.legal.stand != "" %}<p class="muted">{{ d.legal.stand | escape }}</p>
+{% endif %}</div></article>
+{%- endif %}
+</main>
+
+<footer><div class="wrap">
+<div>{{ d.footer.copyright | escape }}</div>
+<div><a href="{{ page.legal_base }}#impressum"{% if page.lang != "de" %} hreflang="de"{% endif %}>{{ d.footer.impressum | escape }}</a><a href="{{ page.legal_base }}#datenschutz"{% if page.lang != "de" %} hreflang="de"{% endif %}>{{ d.footer.datenschutz | escape }}</a><a href="{{ page.other_url }}" hreflang="{{ page.other_lang }}" lang="{{ page.other_lang }}">{{ d.footer.other_language | escape }}</a></div>
+</div></footer>
+</body>
+</html>
