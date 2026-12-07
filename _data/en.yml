@@ -34,6 +34,7 @@ games:
   - name: Chicken Chase
     status: Coming soon
     highlight: false
+    favorite: Pascal’s favourite
     claim: ""
     text: >-
       A tactics game for Android with 50 maps of 20 waves each. Use your hunters
@@ -60,6 +61,7 @@ games:
   - name: Kugelklau
     status: In development
     highlight: true
+    favorite: Jens' favourite
     claim: Their ammo. Your universe.
     text: >-
       A space action game for your phone, played with a single finger. Keep your
