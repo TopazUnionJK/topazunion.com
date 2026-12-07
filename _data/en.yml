@@ -1,107 +1,157 @@
 title: TOPAZ UNION Games
-description: 'TOPAZ UNION Games is a game studio and publisher from Neubiberg near Munich. Games: RetroFlip, Chicken Chase and Kugelklau.'
+description: >-
+  TOPAZ UNION Games is a game studio and publisher from Neubiberg near Munich.
+  Games: RetroFlip, Chicken Chase and Kugelklau.
 hero:
   over: Studio & Publisher
   title: It all starts with the idea
-  lead: Every game begins with a simple idea, an interaction or a principle. From there we build games for phones and browsers. We are based in Neubiberg near Munich.
+  lead: >-
+    Every game begins with a simple idea, an interaction or a principle. From
+    there we build games for phones and browsers. We are based in Neubiberg near
+    Munich.
   button: See our games
 games_section:
   over: Games
   title: Our games
 games:
-- name: RetroFlip
-  status: Coming soon
-  highlight: false
-  claim: ''
-  text: Pinball for your phone with 15 classic tables in retro style. From the deep sea to the disco floor, every table has its own theme.
-  facts: []
-  note: The graphics adjust to your phone automatically, older devices included.
-  layout: hoch
-  images:
-  - src: /img/retroflip-disco.jpg
-    alt: RetroFlip, Disco Fever ’79 table with neon lights and a dance floor
-    caption: Disco Fever ’79
-  - src: /img/retroflip-abyss.jpg
-    alt: RetroFlip, Abyss ’89 table with an underwater world and jellyfish
-    caption: Abyss ’89
-- name: Chicken Chase
-  status: Coming soon
-  highlight: false
-  claim: ''
-  text: A tactics game for Android with 50 maps of 20 waves each. Use your hunters to send the chickens on detours while flying ducks zigzag across the farmyard.
-  facts: []
-  note: Five hunter types to choose from. Which one is worth your next build point?
-  layout: quer
-  images:
-  - src: /img/chickenchase-hofwiese.jpg
-    alt: 'Chicken Chase, Hofwiese: build preview with a rerouted path'
-    caption: 'Hofwiese: build preview with a rerouted path'
-  - src: /img/chickenchase-beeterde.jpg
-    alt: 'Chicken Chase, Beeterde: hunters slow down and catch the chickens'
-    caption: 'Beeterde: hunters slow down and catch the chickens'
-  - src: /img/chickenchase-scharrsand.jpg
-    alt: 'Chicken Chase, Scharrsand: flying ducks cross the ground route'
-    caption: 'Scharrsand: flying ducks cross the ground route'
-  - src: /img/chickenchase-stoppelfeld.jpg
-    alt: 'Chicken Chase, Stoppelfeld: an earthquake hits the ground animals'
-    caption: 'Stoppelfeld: an earthquake hits the ground animals'
-- name: Kugelklau
-  status: In development
-  highlight: true
-  claim: Their ammo. Your universe.
-  text: A space action game for your phone, played with a single finger. Keep your finger on the screen, steer your little ship and catch the enemies’ bullets. Let go, and the ship fires everything it caught back as a volley.
-  facts:
-  - '**One gesture for everything:** hold to dodge and collect, release to attack.'
-  - The expedition starts on Earth and moves planet by planet through the solar system, with campaign flights and a boss at the end of each stage.
-  - '**Companions and hangar:** rescued companions fight alongside you, gold and fragments upgrade your ship.'
-  - Make it through without a hit and you earn every star.
-  note: Kugelklau launches on Android first. Want to test it early? Send us an email.
-  layout: hoch
-  images:
-  - src: /img/kugelklau-start.jpg
-    alt: Kugelklau title screen with ship, bullets and enemy
-    caption: Title screen
-  - src: /img/kugelklau-flug.jpg
-    alt: 'Kugelklau in flight: ship at the bottom, enemy formation at the top, bullets in space'
-    caption: In flight, level 1
+  - name: RetroFlip
+    status: Coming soon
+    highlight: false
+    claim: ""
+    text: >-
+      Pinball for your phone with 15 classic tables in retro style. From the
+      deep sea to the disco floor, every table has its own theme.
+    facts: []
+    note: The graphics adjust to your phone automatically, older devices included.
+    layout: hoch
+    images:
+      - src: /img/retroflip-disco.jpg
+        alt: RetroFlip, Disco Fever ’79 table with neon lights and a dance floor
+        caption: Disco Fever ’79
+      - src: /img/retroflip-abyss.jpg
+        alt: RetroFlip, Abyss ’89 table with an underwater world and jellyfish
+        caption: Abyss ’89
+  - name: Chicken Chase
+    status: Coming soon
+    highlight: false
+    claim: ""
+    text: >-
+      A tactics game for Android with 50 maps of 20 waves each. Use your hunters
+      to send the chickens on detours while flying ducks zigzag across the
+      farmyard.
+    facts: []
+    note: >-
+      Five hunter types to choose from. Which one is worth your next build
+      point?
+    layout: quer
+    images:
+      - src: /img/chickenchase-hofwiese.jpg
+        alt: "Chicken Chase, Hofwiese: build preview with a rerouted path"
+        caption: "Hofwiese: build preview with a rerouted path"
+      - src: /img/chickenchase-beeterde.jpg
+        alt: "Chicken Chase, Beeterde: hunters slow down and catch the chickens"
+        caption: "Beeterde: hunters slow down and catch the chickens"
+      - src: /img/chickenchase-scharrsand.jpg
+        alt: "Chicken Chase, Scharrsand: flying ducks cross the ground route"
+        caption: "Scharrsand: flying ducks cross the ground route"
+      - src: /img/chickenchase-stoppelfeld.jpg
+        alt: "Chicken Chase, Stoppelfeld: an earthquake hits the ground animals"
+        caption: "Stoppelfeld: an earthquake hits the ground animals"
+  - name: Kugelklau
+    status: In development
+    highlight: true
+    claim: Their ammo. Your universe.
+    text: >-
+      A space action game for your phone, played with a single finger. Keep your
+      finger on the screen, steer your little ship and catch the enemies’
+      bullets. Let go, and the ship fires everything it caught back as a volley.
+    facts:
+      - >-
+        **One gesture for everything:** hold to dodge and collect, release to
+        attack.
+      - >-
+        The expedition starts on Earth and moves planet by planet through the
+        solar system, with campaign flights and a boss at the end of each stage.
+      - >-
+        **Companions and hangar:** rescued companions fight alongside you, gold
+        and fragments upgrade your ship.
+      - Make it through without a hit and you earn every star.
+    note: >-
+      Kugelklau launches on Android first. Want to test it early? Send us an
+      email.
+    layout: hoch
+    images:
+      - src: /img/kugelklau-start.jpg
+        alt: Kugelklau title screen with ship, bullets and enemy
+        caption: Title screen
+      - src: /img/kugelklau-flug.jpg
+        alt: >-
+          Kugelklau in flight: ship at the bottom, enemy formation at the top,
+          bullets in space
+        caption: In flight, level 1
 planned:
   status: Planned
   games:
-  - name: Piratenschach
-    image: /img/piratenschach.jpg
-    alt: Piratenschach, a match in progress with three crews on the triangular board
-    focus: center
-    text: A strategy game for three crews on a triangular board of 100 squares. The first to hold 51 squares wins. Play against the computer at five difficulty levels, or with two or three people on one device.
-  - name: Lottas Atelier
-    image: /img/lottas-atelier.jpg
-    alt: Lottas Atelier, Lili and Milo standing together in the boutique
-    focus: center 35%
-    text: 'A dress-up game with Lili and Milo: mix clothes, hairstyles and accessories, try out colours and paint your own fabric patterns. Finished looks go into the photo album.'
-  - name: Mias Mandala
-    image: /img/mias-mandala.jpg
-    alt: Mias Mandala, a partly coloured butterfly next to the colour palette
-    focus: center
-    text: A colouring book with detailed animal, flower and city motifs. Combine single motifs into your own templates or turn photos into colouring pages. Works offline too.
-  - name: Garden Rush
-    image: /img/garden-rush.jpg
-    alt: Garden Rush, main menu with Willi the garden gnome in front of a blooming greenhouse
-    focus: center
-    text: 'A maze game starring Willi the garden gnome: 60 levels across twelve gardens. Willi collects golden pebbles and dodges the neighbours, all with one finger.'
+    - name: Piratenschach
+      image: /img/piratenschach.jpg
+      alt: >-
+        Piratenschach, a match in progress with three crews on the triangular
+        board
+      focus: center
+      text: >-
+        A strategy game for three crews on a triangular board of 100 squares.
+        The first to hold 51 squares wins. Play against the computer at five
+        difficulty levels, or with two or three people on one device.
+    - name: Lottas Atelier
+      image: /img/lottas-atelier.jpg
+      alt: Lottas Atelier, Lili and Milo standing together in the boutique
+      focus: center 35%
+      text: >-
+        A dress-up game with Lili and Milo: mix clothes, hairstyles and
+        accessories, try out colours and paint your own fabric patterns.
+        Finished looks go into the photo album.
+    - name: Mias Mandala
+      image: /img/mias-mandala.jpg
+      alt: Mias Mandala, a partly coloured butterfly next to the colour palette
+      focus: center
+      text: >-
+        A colouring book with detailed animal, flower and city motifs. Combine
+        single motifs into your own templates or turn photos into colouring
+        pages. Works offline too.
+    - name: Garden Rush
+      image: /img/garden-rush.jpg
+      alt: >-
+        Garden Rush, main menu with Willi the garden gnome in front of a
+        blooming greenhouse
+      focus: center
+      text: >-
+        A maze game starring Willi the garden gnome: 60 levels across twelve
+        gardens. Willi collects golden pebbles and dodges the neighbours, all
+        with one finger.
 studio:
   over: Studio
   title: Who we are
-  text: TOPAZ UNION Games is a small team from Bavaria. We make games you understand in a minute and don’t put down for a while.
+  text: >-
+    TOPAZ UNION Games is a small team from Bavaria. We make games that you can
+    understand in a minute—and that’s why you won’t want to put them down.
+
+    We’ve been developing our own games together for about two years. During
+    that time, we’ve brought our initial ideas to life on mobile devices, tested
+    different control schemes, and refined the rules until they felt just right
+    when playing.
   people:
-  - role: Managing Director · Publishing
-    name: Jens Kalberlah
-    email: j.kalberlah@topazunion.com
-  - role: Managing Director · Lead Game Designer
-    name: Pascal Kloster
-    email: p.kloster@topazunion.com
+    - role: Managing Director · Publishing
+      name: Jens Kalberlah
+      email: j.kalberlah@topazunion.com
+    - role: Managing Director · Lead Game Designer
+      name: Pascal Kloster
+      email: p.kloster@topazunion.com
 contact:
   over: Contact
   title: Get in touch
-  text: 'Press, partnerships, funding or keen to playtest: we’d love to hear from you.'
+  text: >-
+    Press, partnerships, funding or keen to playtest: we’d love to hear from
+    you.
   email: j.kalberlah@topazunion.com
   address: TOPAZ UNION Games · Schulzstraße 3b · 85579 Neubiberg · Germany
 footer:
