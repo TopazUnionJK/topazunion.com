@@ -31,7 +31,7 @@
 <h2>{{ d.games_section.title | escape }}</h2>
 {%- for g in d.games %}
 {%- assign quer = false %}{% if g.layout == "quer" or g.images == nil or g.images.size == 0 %}{% assign quer = true %}{% endif %}
-<div class="feature{% if quer %} wide{% endif %}">
+<div class="feature{% if quer %} wide{% endif %}{% if g.favorite and g.favorite != "" %} has-fav{% endif %}">
 <div class="ftext">
 {%- assign hasstat = false %}{% if g.status and g.status != "" %}{% assign hasstat = true %}{% endif %}{% if g.favorite and g.favorite != "" %}{% assign hasstat = true %}{% endif %}
 {% if hasstat %}<div class="tagrow">{% if g.status and g.status != "" %}<span class="tag{% unless g.highlight %} tag-soon{% endunless %}">{{ g.status | escape }}</span>{% endif %}{% include fav.html f=g.favorite %}</div>
@@ -50,7 +50,7 @@
 {%- endfor %}
 {%- if d.planned.games and d.planned.games.size > 0 %}
 <div class="pgrid">
-{% for p in d.planned.games %}<div class="card pcard">
+{% for p in d.planned.games %}<div class="card pcard{% if p.favorite and p.favorite != "" %} has-fav{% endif %}">
 <div class="ptext">
 <div class="tagrow">{% if d.planned.status and d.planned.status != "" %}<span class="tag tag-soon">{{ d.planned.status | escape }}</span>{% endif %}{% include fav.html f=p.favorite %}</div>
 <h3>{{ p.name | escape }}</h3>
