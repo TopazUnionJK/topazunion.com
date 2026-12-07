@@ -34,7 +34,7 @@ games:
   - name: Chicken Chase
     status: Demnächst
     highlight: false
-    favorite: Pascal's Lieblingsspiel
+    favorite: Pascals Lieblingsspiel
     claim: ""
     text: >-
       Ein Taktikspiel für Android mit 50 Karten und je 20 Wellen. Mit deinen
@@ -61,7 +61,7 @@ games:
   - name: Kugelklau
     status: In Arbeit
     highlight: true
-    favorite: Jens' Liebelingsspiel
+    favorite: Jens Lieblingsspiel
     claim: Deren Munition. Dein Universum.
     text: >-
       Ein Weltraum-Actionspiel für das Handy, gespielt mit einem einzigen
