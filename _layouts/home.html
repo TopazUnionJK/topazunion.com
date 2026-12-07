@@ -56,7 +56,10 @@
 <h3>{{ p.name | escape }}</h3>
 {% if p.text and p.text != "" %}<p class="muted">{% include md.html t=p.text %}</p>{% endif %}
 </div>
-{% if p.image and p.image != "" %}<img class="pthumb" src="{{ p.image | escape }}" alt="{{ p.alt | escape }}" loading="lazy"{% if p.focus and p.focus != "center" %} style="object-position:{{ p.focus }}"{% endif %}>{% endif %}
+{% if p.images and p.images.size > 0 %}<div class="shots">
+{% for i in p.images %}{% if i.src and i.src != "" %}<figure><img src="{{ i.src | escape }}" alt="{{ i.alt | escape }}" loading="lazy">{% if i.caption and i.caption != "" %}<figcaption>{{ i.caption | escape }}</figcaption>{% endif %}</figure>
+{% endif %}{% endfor %}</div>
+{% elsif p.image and p.image != "" %}<img class="pthumb" src="{{ p.image | escape }}" alt="{{ p.alt | escape }}" loading="lazy"{% if p.focus and p.focus != "center" %} style="object-position:{{ p.focus }}"{% endif %}>{% endif %}
 </div>
 {% endfor %}</div>
 {%- endif %}

@@ -83,49 +83,59 @@ games:
       email.
     layout: hoch
     images:
-      - src: /img/kugelklau-start.jpg
-        alt: Kugelklau title screen with ship, bullets and enemy
-        caption: Title screen
-      - src: /img/kugelklau-flug.jpg
-        alt: >-
-          Kugelklau in flight: ship at the bottom, enemy formation at the top,
-          bullets in space
-        caption: In flight, level 1
+      - src: /img/kugelklau-begleiter.jpg
+        alt: 'Kugelklau in flight: the ship with its companions in front of a planet'
+        caption: In flight · companions in action
+      - src: /img/kugelklau-hangar.jpg
+        alt: Kugelklau, the hangar with the pulse cannon upgrade
+        caption: In the hangar · pulse cannon
 planned:
   status: Planned
   games:
     - name: Piratenschach
-      image: /img/piratenschach.jpg
-      alt: >-
-        Piratenschach, a match in progress with three crews on the triangular
-        board
-      focus: center
+      images:
+        - src: /img/piratenschach-crews.jpg
+          alt: Piratenschach, two pirates at the table with the triangular board
+          caption: Three crews at the table
+        - src: /img/piratenschach-brett.jpg
+          alt: Piratenschach, the triangular board with the three crews’ squares seen from above
+          caption: The board from above
       text: >-
         A strategy game for three crews on a triangular board of 100 squares.
         The first to hold 51 squares wins. Play against the computer at five
         difficulty levels, or with two or three people on one device.
     - name: Lottas Atelier
-      image: /img/lottas-atelier.jpg
-      alt: Lottas Atelier, Lili and Milo standing together in the boutique
-      focus: center 35%
+      images:
+        - src: /img/lottas-atelier-lili.jpg
+          alt: Lottas Atelier, Lili in a pink skirt in the boutique
+          caption: Lili in the boutique
+        - src: /img/lottas-atelier-milo.jpg
+          alt: Lottas Atelier, Lili and Milo standing together in the boutique
+          caption: Trying on outfits with Milo
       text: >-
         A dress-up game with Lili and Milo: mix clothes, hairstyles and
         accessories, try out colours and paint your own fabric patterns.
         Finished looks go into the photo album.
     - name: Mias Mandala
-      image: /img/mias-mandala.jpg
-      alt: Mias Mandala, a partly coloured butterfly next to the colour palette
-      focus: center
+      images:
+        - src: /img/mias-mandala-schmetterling.jpg
+          alt: Mias Mandala, a partly coloured butterfly
+          caption: A butterfly gets its colours
+        - src: /img/mias-mandala-katze.jpg
+          alt: Mias Mandala, a cat motif ready for colouring
+          caption: A cat motif to colour in
       text: >-
         A colouring book with detailed animal, flower and city motifs. Combine
         single motifs into your own templates or turn photos into colouring
         pages. Works offline too.
     - name: Garden Rush
-      image: /img/garden-rush.jpg
-      alt: >-
-        Garden Rush, main menu with Willi the garden gnome in front of a
-        blooming greenhouse
-      focus: center
+      images:
+        - src: /img/garden-rush-erster-garten.jpg
+          alt: Garden Rush, the maze in the first garden
+          caption: The first garden
+        - src: /img/garden-rush-herbstgarten.jpg
+          alt: Garden Rush, an autumn garden with leaves and neighbours in the maze
+          caption: Autumn garden in level 36
       text: >-
         A maze game starring Willi the garden gnome: 60 levels across twelve
         gardens. Willi collects golden pebbles and dodges the neighbours, all

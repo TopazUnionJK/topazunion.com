@@ -84,45 +84,59 @@ games:
       schreibt uns eine E-Mail.
     layout: hoch
     images:
-      - src: /img/kugelklau-start.jpg
-        alt: Kugelklau Startbildschirm mit Schiff, Kugeln und Gegner
-        caption: Startbildschirm
-      - src: /img/kugelklau-flug.jpg
-        alt: "Kugelklau im Flug: Schiff unten, Gegnerformation oben, Kugeln im Raum"
-        caption: Im Flug, Level 1
+      - src: /img/kugelklau-begleiter.jpg
+        alt: 'Kugelklau im Flug: das Schiff mit Begleitern vor einem Planeten'
+        caption: Im Flug · Begleiter im Einsatz
+      - src: /img/kugelklau-hangar.jpg
+        alt: Kugelklau, der Hangar mit der Verbesserung der Impulskanone
+        caption: Im Hangar · Impulskanone
 planned:
   status: In Planung
   games:
     - name: Piratenschach
-      image: /img/piratenschach.jpg
-      alt: Piratenschach, laufende Partie mit drei Crews auf dem dreieckigen Brett
-      focus: center
+      images:
+        - src: /img/piratenschach-crews.jpg
+          alt: Piratenschach, zwei Piraten sitzen am Tisch mit dem dreieckigen Spielbrett
+          caption: Drei Crews am Spieltisch
+        - src: /img/piratenschach-brett.jpg
+          alt: Piratenschach, das dreieckige Brett mit den Feldern der drei Crews von oben
+          caption: Das Brett in der Draufsicht
       text: >-
         Ein Strategiespiel für drei Crews auf einem dreieckigen Brett mit 100
         Feldern. Wer zuerst 51 Felder besitzt, gewinnt. Gespielt wird gegen den
         Computer in fünf Stärken oder zu zweit und zu dritt an einem Gerät.
     - name: Lottas Atelier
-      image: /img/lottas-atelier.jpg
-      alt: Lottas Atelier, Lili und Milo stehen gemeinsam in der Boutique
-      focus: center 35%
+      images:
+        - src: /img/lottas-atelier-lili.jpg
+          alt: Lottas Atelier, Lili im rosa Rock in der Boutique
+          caption: Lili in der Boutique
+        - src: /img/lottas-atelier-milo.jpg
+          alt: Lottas Atelier, Lili und Milo stehen gemeinsam in der Boutique
+          caption: Gemeinsame Anprobe mit Milo
       text: >-
         Ein Anziehspiel mit Lili und Milo: Kleidung, Frisuren und Accessoires
         kombinieren, Farben ausprobieren und eigene Stoffmuster malen. Die
         fertigen Looks kommen ins Fotoalbum.
     - name: Mias Mandala
-      image: /img/mias-mandala.jpg
-      alt: Mias Mandala, teilweise ausgemalter Schmetterling neben der Farbpalette
-      focus: center
+      images:
+        - src: /img/mias-mandala-schmetterling.jpg
+          alt: Mias Mandala, ein teilweise ausgemalter Schmetterling
+          caption: Ein Schmetterling bekommt Farbe
+        - src: /img/mias-mandala-katze.jpg
+          alt: Mias Mandala, ein Katzenmotiv als Ausmalvorlage
+          caption: Ein Katzenmotiv zum Ausmalen
       text: >-
         Ein Malbuch mit detailreichen Tier-, Blumen- und Stadtmotiven. Aus
         einzelnen Motiven entstehen eigene Vorlagen, aus Fotos werden
         Ausmalbilder. Funktioniert auch offline.
     - name: Garden Rush
-      image: /img/garden-rush.jpg
-      alt: >-
-        Garden Rush, Hauptmenü mit Gartenzwerg Willi vor einem blühenden
-        Gewächshaus
-      focus: center
+      images:
+        - src: /img/garden-rush-erster-garten.jpg
+          alt: Garden Rush, das Labyrinth im ersten Garten
+          caption: Der erste Garten
+        - src: /img/garden-rush-herbstgarten.jpg
+          alt: Garden Rush, ein Herbstgarten mit Laub und Nachbarn im Labyrinth
+          caption: Herbstgarten in Level 36
       text: >-
         Ein Labyrinthspiel mit dem Gartenzwerg Willi: 60 Level in zwölf Gärten.
         Willi sammelt goldene Steinchen und weicht den Nachbarn aus, gesteuert

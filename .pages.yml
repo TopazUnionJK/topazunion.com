@@ -83,19 +83,16 @@ content:
             fields:
               - { name: name, label: Name, type: string, required: true }
               - { name: favorite, label: Lieblingsspiel-Etikett (optional), type: string, description: "Leer lassen = kein Etikett. Beispiel: Jens’ Lieblingsspiel / Pascal’s favourite" }
-              - { name: image, label: Bild, type: image, description: "Wird im Format 4:3 zugeschnitten." }
-              - { name: alt, label: Bildbeschreibung, type: string }
-              - name: focus
-                label: Bildausschnitt
-                type: select
-                default: center
-                options:
-                  values:
-                    - { value: center, label: Mitte }
-                    - { value: "center 15%", label: Oben }
-                    - { value: "center 35%", label: Etwas oberhalb der Mitte }
-                    - { value: "center 85%", label: Unten }
               - { name: text, label: Text, type: text }
+              - name: images
+                label: Bilder
+                type: object
+                list: true
+                description: "Am besten zwei Bilder im gleichen Seitenverhältnis, sie stehen nebeneinander."
+                fields:
+                  - { name: src, label: Bild, type: image }
+                  - { name: alt, label: Bildbeschreibung (für Screenreader und Google), type: string }
+                  - { name: caption, label: Bildunterschrift, type: string }
       - &studio
         name: studio
         label: Studio
