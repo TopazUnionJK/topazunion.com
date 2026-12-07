@@ -33,7 +33,8 @@
 {%- assign quer = false %}{% if g.layout == "quer" or g.images == nil or g.images.size == 0 %}{% assign quer = true %}{% endif %}
 <div class="feature{% if quer %} wide{% endif %}">
 <div class="ftext">
-{% if g.status and g.status != "" %}<span class="tag{% unless g.highlight %} tag-soon{% endunless %}">{{ g.status | escape }}</span>
+{%- assign hasstat = false %}{% if g.status and g.status != "" %}{% assign hasstat = true %}{% endif %}{% if g.favorite and g.favorite != "" %}{% assign hasstat = true %}{% endif %}
+{% if hasstat %}<div class="tagrow">{% if g.status and g.status != "" %}<span class="tag{% unless g.highlight %} tag-soon{% endunless %}">{{ g.status | escape }}</span>{% endif %}{% include fav.html f=g.favorite %}</div>
 {% endif %}<h3 class="gname">{{ g.name | escape }}</h3>
 {% if g.claim and g.claim != "" %}<p class="claim">{{ g.claim | escape }}</p>
 {% endif %}{% if g.text and g.text != "" %}<p>{% include md.html t=g.text %}</p>
@@ -48,12 +49,16 @@
 {% endif %}</div>
 {%- endfor %}
 {%- if d.planned.games and d.planned.games.size > 0 %}
-<div class="card plan">
-{% if d.planned.status and d.planned.status != "" %}<span class="tag tag-soon">{{ d.planned.status | escape }}</span>{% endif %}
-<ul class="plist">
-{% for p in d.planned.games %}<li>{% if p.image and p.image != "" %}<img class="pthumb" src="{{ p.image | escape }}" alt="{{ p.alt | escape }}" loading="lazy"{% if p.focus and p.focus != "center" %} style="object-position:{{ p.focus }}"{% endif %}>{% endif %}<h3>{{ p.name | escape }}</h3>{% if p.text and p.text != "" %}<p class="muted">{% include md.html t=p.text %}</p>{% endif %}</li>
-{% endfor %}</ul>
+<div class="pgrid">
+{% for p in d.planned.games %}<div class="card pcard">
+<div class="ptext">
+<div class="tagrow">{% if d.planned.status and d.planned.status != "" %}<span class="tag tag-soon">{{ d.planned.status | escape }}</span>{% endif %}{% include fav.html f=p.favorite %}</div>
+<h3>{{ p.name | escape }}</h3>
+{% if p.text and p.text != "" %}<p class="muted">{% include md.html t=p.text %}</p>{% endif %}
 </div>
+{% if p.image and p.image != "" %}<img class="pthumb" src="{{ p.image | escape }}" alt="{{ p.alt | escape }}" loading="lazy"{% if p.focus and p.focus != "center" %} style="object-position:{{ p.focus }}"{% endif %}>{% endif %}
+</div>
+{% endfor %}</div>
 {%- endif %}
 </div></section>
 

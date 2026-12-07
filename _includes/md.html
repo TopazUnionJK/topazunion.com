@@ -1,3 +1,3 @@
-{{ include.t | markdownify | strip | replace: "</p>
+{{ include.t | markdownify | strip | replace: "<br />", "<br><br>" | replace: "</p>
 
 <p>", "<br><br>" | replace: "<p>", "" | replace: "</p>", "" | strip }}
