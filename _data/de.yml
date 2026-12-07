@@ -128,17 +128,14 @@ planned:
 studio:
   over: Studio
   title: Wer steht dahinter
-  text: |-
-    TOPAZ UNION Games ist ein kleines Team aus
-    Bayern. Wir machen Spiele, die man in einer
-    Minute versteht und deshalb nicht so schnell
-    weglegt.
-    Seit rund zwei Jahren entwickeln wir
-    gemeinsam eigene Spiele. In dieser Zeit haben
-    wir erste Ideen aufs Handy gebracht,
-    Steuerungen ausprobiert und Spielregeln so
-    lange verfeinert, bis sie sich beim Spielen richtig
-    angefühlt haben.
+  text: >-
+    TOPAZ UNION Games ist ein kleines Team aus Bayern. Wir machen Spiele, die
+    man in einer Minute versteht und deshalb nicht so schnell weglegt.
+
+    Seit rund zwei Jahren entwickeln wir gemeinsam eigene Spiele. In dieser Zeit
+    haben wir erste Ideen aufs Handy gebracht, Steuerungen ausprobiert und
+    Spielregeln so lange verfeinert, bis sie sich beim Spielen richtig angefühlt
+    haben.
   people:
     - role: Geschäftsführer · Publishing
       name: Jens Kalberlah
