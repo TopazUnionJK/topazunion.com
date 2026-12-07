@@ -46,7 +46,7 @@ content:
           - { name: name, label: Name, type: string, required: true }
           - { name: status, label: Status-Etikett, type: string, description: "z. B. Demnächst, In Arbeit" }
           - { name: highlight, label: Etikett orange hervorheben, type: boolean, description: "Laut CI nur bei einem Spiel pro Seite (aktuell Kugelklau)." }
-      - { name: favorite, label: Lieblingsspiel-Etikett (optional), type: string, description: "Leer lassen = kein Etikett. Beispiel: Jens’ Lieblingsspiel / Pascal’s favourite" }
+          - { name: favorite, label: Lieblingsspiel-Etikett (optional), type: string, description: "Leer lassen = kein Etikett. Beispiel: Jens’ Lieblingsspiel / Pascal’s favourite" }
           - { name: claim, label: Claim (optional), type: string }
           - { name: text, label: Haupttext, type: text, description: "**fett** und [Link](https://…) sind möglich. Leerzeile = Zeilenumbruch. Keine Listen oder Überschriften." }
           - { name: facts, label: Aufzählungspunkte (optional), type: string, list: true }
